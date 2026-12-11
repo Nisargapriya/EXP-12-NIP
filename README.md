@@ -27,5 +27,5 @@ To complete the **Cisco Networking Academy – CCNA: Introduction to Networks** 
 ---
 
 ## Repository Contents
-* `CCNA-_Introduction_to_Networks_certificate_nisargapriya1006-gmail-com_883a9e37-4ad5-45d1-b37f-41add992397c.pdf` – Cisco Networking Academy / TNSDC Course Certificate[cite: 16].
-* `CCNAITNUpdated20261210-20-rij5ms.pdf` – Cisco Networking Academy Verified Certificate of Course Completion[cite: 17].
+* `CCNA-_Introduction_to_Networks_certificate_nisargapriya1006-gmail-com_883a9e37-4ad5-45d1-b37f-41add992397c.pdf` – Cisco Networking Academy / TNSDC Course Certificate
+* `CCNAITNUpdated20261210-20-rij5ms.pdf` – Cisco Networking Academy Verified Certificate of Course Completion
